@@ -1,0 +1,128 @@
+{
+    "restaurant": {
+      "name": "Food Studio",
+      "description": "Authentic flavors, fresh ingredients",
+      "phone": "01-4314135",
+      "address": "Thankot, Chandragiri, Kathmandu"
+    },
+    "categories": [
+      {
+        "id": "appetizers",
+        "name": "Appetizers",
+        "icon": "🥗",
+        "items": [
+          {
+            "id": 1,
+            "name": "Crispy Spring Rolls",
+            "price": "$8.99",
+            "description": "Fresh vegetables wrapped in crispy pastry, served with sweet chili sauce",
+            "isVegetarian": true,
+            "isSpicy": false,
+            "rating": 4.5
+          },
+          {
+            "id": 2,
+            "name": "Buffalo Wings",
+            "price": "$12.99",
+            "description": "Crispy chicken wings tossed in spicy buffalo sauce",
+            "isVegetarian": false,
+            "isSpicy": true,
+            "rating": 4.7
+          },
+          {
+            "id": 3,
+            "name": "Garlic Bread",
+            "price": "$6.99",
+            "description": "Homemade bread with garlic butter and herbs",
+            "isVegetarian": true,
+            "isSpicy": false,
+            "rating": 4.3
+          }
+        ]
+      },
+      {
+        "id": "mains",
+        "name": "Main Courses",
+        "icon": "🍽️",
+        "items": [
+          {
+            "id": 4,
+            "name": "Grilled Salmon",
+            "price": "$24.99",
+            "description": "Fresh Atlantic salmon with lemon herb butter and seasonal vegetables",
+            "isVegetarian": false,
+            "isSpicy": false,
+            "rating": 4.8
+          },
+          {
+            "id": 5,
+            "name": "Chicken Tikka Masala",
+            "price": "$18.99",
+            "description": "Tender chicken in creamy tomato curry sauce with basmati rice",
+            "isVegetarian": false,
+            "isSpicy": true,
+            "rating": 4.6
+          },
+          {
+            "id": 6,
+            "name": "Vegetarian Pasta",
+            "price": "$16.99",
+            "description": "Penne pasta with seasonal vegetables in garlic olive oil",
+            "isVegetarian": true,
+            "isSpicy": false,
+            "rating": 4.4
+          }
+        ]
+      },
+      {
+        "id": "desserts",
+        "name": "Desserts",
+        "icon": "🍰",
+        "items": [
+          {
+            "id": 7,
+            "name": "Chocolate Lava Cake",
+            "price": "$9.99",
+            "description": "Warm chocolate cake with molten center, served with vanilla ice cream",
+            "isVegetarian": true,
+            "isSpicy": false,
+            "rating": 4.9
+          },
+          {
+            "id": 8,
+            "name": "Tiramisu",
+            "price": "$8.99",
+            "description": "Classic Italian dessert with coffee-soaked ladyfingers",
+            "isVegetarian": true,
+            "isSpicy": false,
+            "rating": 4.7
+          }
+        ]
+      },
+      {
+        "id": "beverages",
+        "name": "Beverages",
+        "icon": "🥤",
+        "items": [
+          {
+            "id": 9,
+            "name": "Fresh Orange Juice",
+            "price": "$4.99",
+            "description": "Freshly squeezed orange juice",
+            "isVegetarian": true,
+            "isSpicy": false,
+            "rating": 4.5
+          },
+          {
+            "id": 10,
+            "name": "Coffee",
+            "price": "$3.99",
+            "description": "Premium arabica coffee, hot or iced",
+            "isVegetarian": true,
+            "isSpicy": false,
+            "rating": 4.4
+          }
+        ]
+      }
+    ]
+  }
