@@ -184,9 +184,14 @@ return (
     <footer className="bg-gray-800 text-white mt-auto">
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="text-center">
-          <h3 className="text-xl font-semibold mb-4">{menuData.restaurant.name}</h3>
-          <p className="text-gray-300 mb-4">Thank you for choosing us!</p>
-          <div className="flex items-center justify-center space-x-6 text-sm">
+          <h3 className="text-xl font-semibold mb-1">{menuData.restaurant.name}</h3>
+          <p className="text-gray-300 mb-2">Thank you for choosing us!</p>
+          <div className="flex items-center justify-center gap-4 text-sm">
+            <div className="flex items-center">
+              <a href="https://www.facebook.com/thefood.studio.th" target="_blank" rel="noopener noreferrer">
+                <img src="Facebook_Logo_Primary.png" alt="Facebook" className="h-6 w-6" />
+              </a>
+            </div>
             <div className="flex items-center">
               <Phone className="h-4 w-4 mr-2" />
               {menuData.restaurant.phone}
