@@ -7,120 +7,570 @@
     },
     "categories": [
       {
-        "id": "appetizers",
-        "name": "Appetizers",
-        "icon": "🥗",
+        "id": "Breakfast",
+        "name": "Breakfast",
+        "icon": "🥪",
         "items": [
           {
             "id": 1,
-            "name": "Crispy Spring Rolls",
-            "price": "$8.99",
-            "description": "Fresh vegetables wrapped in crispy pastry, served with sweet chili sauce",
-            "isVegetarian": true,
-            "isSpicy": false,
-            "rating": 4.5
+            "name": "Breakfast",
+            "price": "Rs. 300",
+            "description": "2pcs Toast Bread, Plain Omelette, french fries, Tea or coffee, 1pc sausage"
+          }
+        ]
+      },
+      {
+        "id": "Hot Beverages",
+        "name": "Hot Beverages",
+        "icon": "☕️",
+        "items": [
+          {
+            "id": 1,
+            "name": "Coffee",
+            "type": ["Black", "Milk"],
+            "price": ["Rs. 50", "Rs. 80"]
           },
           {
             "id": 2,
-            "name": "Buffalo Wings",
-            "price": "$12.99",
-            "description": "Crispy chicken wings tossed in spicy buffalo sauce",
-            "isVegetarian": false,
-            "isSpicy": true,
-            "rating": 4.7
+            "name": "Tea",
+            "type": ["Black", "Milk"],
+            "price": ["Rs. 20", "Rs. 40"]
           },
           {
             "id": 3,
-            "name": "Garlic Bread",
-            "price": "$6.99",
-            "description": "Homemade bread with garlic butter and herbs",
-            "isVegetarian": true,
-            "isSpicy": false,
-            "rating": 4.3
+            "name": "Lemon tea",
+            "type": ["Lemon tea", "Hot lemon"],
+            "price": ["Rs. 40", "Rs. 80"]
           }
         ]
       },
       {
-        "id": "mains",
-        "name": "Main Courses",
-        "icon": "🍽️",
+        "id": "Drinks",
+        "name": "Drinks",
+        "icon": "🍹",
         "items": [
           {
-            "id": 4,
-            "name": "Grilled Salmon",
-            "price": "$24.99",
-            "description": "Fresh Atlantic salmon with lemon herb butter and seasonal vegetables",
-            "isVegetarian": false,
-            "isSpicy": false,
-            "rating": 4.8
+            "id": 1,
+            "name": "Coke / Fanta / Sprite",
+            "price": "Rs. 80"
           },
           {
+            "id": 2,
+            "name": "Lemon soda / Lemon sprite",
+            "price": "Rs. 120" 
+          },
+          {
+            "id": 3,
+            "name": "Plain Lassi",
+            "price": "Rs. 130"
+          },
+          {
+            "id": 4,
+            "name": "Banana Lassi",
+            "price": "Rs. 150"
+          },{
             "id": 5,
-            "name": "Chicken Tikka Masala",
-            "price": "$18.99",
-            "description": "Tender chicken in creamy tomato curry sauce with basmati rice",
-            "isVegetarian": false,
-            "isSpicy": true,
-            "rating": 4.6
+            "name": "Sweet Lassi",
+            "price": "Rs. 150"
           },
           {
             "id": 6,
-            "name": "Vegetarian Pasta",
-            "price": "$16.99",
-            "description": "Penne pasta with seasonal vegetables in garlic olive oil",
-            "isVegetarian": true,
-            "isSpicy": false,
-            "rating": 4.4
+            "name": "Fruit Juice ( 1 glass)",
+            "price": "Rs. 150"
           }
         ]
       },
       {
-        "id": "desserts",
-        "name": "Desserts",
-        "icon": "🍰",
+        "id": "Veggies",
+        "name": "Veggies",
+        "icon": "🍟",
         "items": [
           {
+            "id": 1,
+            "name": "Fries",
+            "type": ["French Fries", "Chips chilly"],
+            "price": ["Rs. 180","Rs. 220"]
+          },
+          {
+            "id": 2,
+            "name": "Mustang Aaloo",
+            "price": "Rs. 180"
+          },
+          {
+            "id": 3,
+            "name": "Papad",
+            "type": ["Plain Papad", "masala Papad"],
+            "price": ["Rs. 75", "Rs. 150"]
+          },
+          {
+            "id": 4,
+            "name": "Mushroom chilly",
+            "price": "Rs. 300"
+          },
+          {
+            "id": 5,
+            "name": "Peanut sadheko",
+            "price": "Rs. 150"
+          },
+          {
+            "id": 6,
+            "name": "seasonal Veg boil",
+            "price": "Rs. 150"
+          },
+          {
             "id": 7,
-            "name": "Chocolate Lava Cake",
-            "price": "$9.99",
-            "description": "Warm chocolate cake with molten center, served with vanilla ice cream",
-            "isVegetarian": true,
-            "isSpicy": false,
-            "rating": 4.9
+            "name": "Green salads",
+            "price": "Rs. 200"
           },
           {
             "id": 8,
-            "name": "Tiramisu",
-            "price": "$8.99",
-            "description": "Classic Italian dessert with coffee-soaked ladyfingers",
-            "isVegetarian": true,
-            "isSpicy": false,
-            "rating": 4.7
+            "name": "Paneer",
+            "type": ["chilly", "pakauda"],
+            "price": ["Rs. 280", "Rs. 250"]
+          },
+          {
+            "id": 9,
+            "name": "Bhatmas sadheko",
+            "price": "Rs. 150"
+          },
+          {
+            "id": 10,
+            "name": "chowchow sadheko",
+            "price": "Rs. 150"
+          },
+          {
+            "id": 11,
+            "name": "sweet corn",
+            "type": ["Plain", "sadheko"],
+            "price": ["Rs. 190", "Rs. 220"]
+          },
+          {
+            "id": 12,
+            "name": "Aaloo palu / Aaloo jeera",
+            "price": "Rs. 150"
+          },
+          {
+            "id": 13,
+            "name": "Mushroom choila",
+            "price": "Rs. 250"
           }
         ]
       },
       {
-        "id": "beverages",
-        "name": "Beverages",
-        "icon": "🥤",
+        "id": "Fried Rice",
+        "name": "Fried Rice",
+        "icon": "🍱",
         "items": [
           {
+            "id": 1,
+            "name": "Veg Fried Rice",
+            "price": "Rs. 130"
+          },
+          {
+            "id": 2,
+            "name": "Egg Fried Rice",
+            "price": "Rs. 150"
+          },
+          {
+            "id": 3,
+            "name": "Buff Fried Rice",
+            "price": "Rs. 180"
+          },
+          {
+            "id": 4,
+            "name": "Chicken Fried Rice",
+            "price": "Rs. 200"
+          },
+          {
+            "id": 5,
+            "name": "Mix Fried Rice",
+            "price": "Rs. 250"
+          }
+        ]
+      },
+      {
+        "id": "Pizza",
+        "name": "Pizza",
+        "icon": "🍕",
+        "items": [
+          {
+            "id": 1,
+            "name": "Cheese Pizza",
+            "price": "Rs. 400"
+          },
+          {
+            "id": 2,
+            "name": "Mushroom Pizza",
+            "price": "Rs. 400"
+          },
+          {
+            "id": 3,
+            "name": "Chicken Pizza",
+            "price": "Rs. 450"
+          },
+          {
+            "id": 4,
+            "name": "Mix Pizza",
+            "price": "Rs. 500"
+          },
+          {
+            "id": 5,
+            "name": "Extra Cheese added",
+            "price": "Rs. 100"
+          }
+        ]
+      },
+      {
+        "id": "Corn Dog",
+        "name": "Corn Dog",
+        "icon": "🌭",
+        "items": [
+          {
+            "id": 1,
+            "name": "Cheese Corn Dog",
+            "price": "Rs. 150"
+          },
+          {
+            "id": 2,
+            "name": "Buff Corn Dog",
+            "price": "Rs. 150"
+          },
+          {
+            "id": 3,
+            "name": "Chicken Corn Dog",
+            "price": "Rs. 170"
+          }
+        ]
+      },
+      {
+        "id": "Momo",
+        "name": "Momo",
+        "icon": "🥟",
+        "items": [
+          {
+            "id": 1,
+            "name": "Steam Momo",
+            "type": ["Veg", "buff", "chicken"],
+            "price": ["Rs. 110", "Rs. 120", "Rs. 150"]
+          },
+          {
+            "id": 2,
+            "name": "Jhol Momo",
+            "type": ["Veg", "buff", "chicken"],
+            "price": ["Rs. 120", "Rs. 140", "Rs. 170"]
+          },
+          {
+            "id": 3,
+            "name": "C Momo",
+            "type": ["Veg", "buff", "chicken"],
+            "price": ["Rs. 160", "Rs. 220", "Rs. 220"]
+          },
+          {
+            "id": 4,
+            "name": "Kothey Momo",
+            "type": ["Veg", "buff", "chicken"],
+            "price": ["Rs. 140", "Rs. 180", "Rs. 190"]
+          },
+          {
+            "id": 5,
+            "name": "Fried Momo",
+            "type": ["Veg", "buff", "chicken"],
+            "price": ["Rs. 130", "Rs. 150", "Rs. 180"]
+          }          
+        ]
+      },
+      {
+        "id": "Noodles",
+        "name": "Noodles",
+        "icon": "🍜",
+        "items": [
+          {
+            "id": 1,
+            "name": "Chowmein",
+            "type": ["Veg", "egg", "buff", "chicken", "mix"],
+            "price": ["Rs. 100", "Rs. 130", "Rs. 130", "Rs. 150", "Rs. 220"]
+          },
+          {
+            "id": 2,
+            "name": "Thukpa",
+            "type": ["Veg", "egg", "buff", "chicken", "mix"],
+            "price": ["Rs. 110", "Rs. 150", "Rs. 160", "Rs. 180", "Rs. 230"]
+          }          
+        ]
+      },
+      {
+        "id": "Biryani",
+        "name": "Biryani",
+        "icon": "🍲",
+        "items": [
+          {
+            "id": 1,
+            "name": "Chicken Biryani",
+            "price": "Rs. 350"
+          },
+          {
+            "id": 2,
+            "name": "Veg Biryani (Paneer)",
+            "price": "Rs. 380"
+          }
+        ]
+      },
+      {
+        "id": "Chicken Snacks",
+        "name": "Chicken Snacks",
+        "icon": "🍗",
+        "items": [
+          {
+            "id": 1,
+            "name": "Chicken Chilly",
+            "type": ["with bone", "boneless"],
+            "price": ["Rs. 250", "Rs. 320"]
+          },
+          {
+            "id": 2,
+            "name": "Chicken Choila",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 3,
+            "name": "Chicken sadheko",
+            "price": "Rs. 300"
+          },
+          {
+            "id": 4,
+            "name": "Chicken Roast",
+            "price": "Rs. 300"
+          },
+          {
+            "id": 5,
+            "name": "Chicken Sekuwa",
+            "price": "Rs. 300"
+          },
+          {
+            "id": 6,
+            "name": "Chicken Kurkure",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 7,
+            "name": "Chicken Buffalo wings (3 pcs full)",
+            "price": "Rs. 450"
+          },
+          {
+            "id": 8,
+            "name": "Chicken wings Fried (3 pcs full)",
+            "price": "Rs. 450"
+          },
+          {
             "id": 9,
-            "name": "Fresh Orange Juice",
-            "price": "$4.99",
-            "description": "Freshly squeezed orange juice",
-            "isVegetarian": true,
-            "isSpicy": false,
-            "rating": 4.5
+            "name": "Chicken Drumstick (2pcs)",
+            "price": "Rs. 300"
           },
           {
             "id": 10,
-            "name": "Coffee",
-            "price": "$3.99",
-            "description": "Premium arabica coffee, hot or iced",
-            "isVegetarian": true,
-            "isSpicy": false,
-            "rating": 4.4
+            "name": "Sausage (3pcs)",
+            "type": ["Boil", "Fry", "chilly"],
+            "price": ["Rs. 170", "Rs. 170", "Rs. 250"]
+          },
+          {
+            "id": 11,
+            "name": "Chicken lollypop (8pcs)",
+            "price": "Rs. 400"
+          }
+        ]
+      },
+            {
+        "id": "Buff Snacks",
+        "name": "Buff Snacks",
+        "icon": "🥩",
+        "items": [
+          {
+            "id": 1,
+            "name": "Buff Choila",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 2,
+            "name": "Buff sekuwa",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 3,
+            "name": "Buff chilly",
+            "price": "Rs. 260"
+          },
+          {
+            "id": 4,
+            "name": "Buff Sukuti",
+            "type": ["fired", "sadheko"],
+            "price": ["Rs. 250", "Rs. 280"]
+          },
+          {
+            "id": 5,
+            "name": "Buff kurkure",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 6,
+            "name": "Sausage (3pcs)",
+            "type": ["Boil", "Fry", "chilly"],
+            "price": ["Rs. 150", "Rs. 150", "Rs. 220"]
+          }
+        ]
+      },
+      {
+        "id": "Burger & Sandwich",
+        "name": "Burger & Sandwich (serve with fries)",
+        "icon": "🍔",
+        "items": [
+          {
+            "id": 1,
+            "name": "Ham Burger",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 2,
+            "name": "Chicken Burger",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 3,
+            "name": "Chicken spicy burger",
+            "price": "Rs. 250"
+          },
+          {
+            "id": 4,
+            "name": "Veg Burger",
+            "price": "Rs. 180"
+          },
+          {
+            "id": 5,
+            "name": "Veg sandwich",
+            "price": "Rs. 170"
+          },
+          {
+            "id": 6,
+            "name": "Chicken Sandwich",
+            "price": "Rs. 250"
+          }
+        ]
+      },
+      {
+        "id": "Fish Item",
+        "name": "Fish Item",
+        "icon": "🐟",
+        "items": [
+          {
+            "id": 1,
+            "name": "Fish Choila",
+            "price": "Rs. 250"
+          }
+        ]
+      },
+      {
+        "id": "Beers and Chers",
+        "name": "Beers and Chers",
+        "icon": "🍺",
+        "items": [
+          {
+            "id": 1,
+            "name": "Tuborg 650ml",
+            "price": "Rs. 550"
+          },
+          {
+            "id": 2,
+            "name": "Nepal Ice",
+            "price": "Rs. 450"
+          },
+          {
+            "id": 3,
+            "name": "Gorkha strong",
+            "price": "Rs. 450"
+          },
+          {
+            "id": 4,
+            "name": "Barasinghe 650ml",
+            "price": "Rs. 500"
+          },
+          {
+            "id": 5,
+            "name": "Barasinghe 330ml",
+            "price": "Rs. 250"
+          }
+        ]
+      },
+      {
+        "id": "Hard Drinks",
+        "name": "Hard Drinks",
+        "icon": "🍹",
+        "items": [
+          {
+            "id": 1,
+            "name": "OLD DURBAR",
+            "type": ["Full", "Half", "Quarter", "60ml", "90ml"],
+            "price": ["Rs. 3900", "Rs. 2000", "Rs. 1100", "Rs. 350", "Rs. 490"]
+          },
+          {
+            "id": 2,
+            "name": "SIGNATURE Red",
+            "type": ["Full", "Half", "Quarter", "60ml", "90ml"],
+            "price": ["Rs. 3600", "Rs. 1850", "Rs. 950", "Rs. 300", "Rs. 450"]
+          },
+          {
+            "id": 3,
+            "name": "8848 VODKA",
+            "type": ["Full", "Half", "Quarter", "60ml", "90ml"],
+            "price": ["Rs. 2700", "Rs. 1400", "Rs. 750", "Rs. 250", "Rs. 375"]
+          },
+          {
+            "id": 4,
+            "name": "MUSTANG",
+            "type": ["Full", "Half", "Quarter"],
+            "price": ["Rs. 1650", "Rs. 850", "Rs. 495"]
+          },
+          {
+            "id": 5,
+            "name": "GOLDEN OAK",
+            "type": ["Full", "Half", "Quarter"],
+            "price": ["Rs. 1700", "Rs. 900", "Rs. 500"]
+          },
+          {
+            "id": 6,
+            "name": "BLACK OAK",
+            "type": ["Full", "Half", "Quarter"],
+            "price": ["Rs. 1850", "Rs. 950", "Rs. 550"]
+          }
+        ]          
+      },
+      {
+        "id": "Somke",
+        "name": "Blow Off Smoke",
+        "icon": "🚬",
+        "items": [
+          {
+            "id": 1,
+            "name": "HOOkAH",
+            "price": "Rs. 350"
+          },
+          {
+            "id": 2,
+            "name": "Surya",
+            "price": "Rs. 25"
+          },
+          {
+            "id": 3,
+            "name": "Surya Light",
+            "price": "Rs. 25"
+          },
+          {
+            "id": 4,
+            "name": "Shikhar Ice",
+            "price": "Rs. 20"
+          },
+          {
+            "id": 5,
+            "name": "Extra coal",
+            "price": "Rs. 50"
           }
         ]
       }

@@ -1,0 +1,329 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fef7f0 0%, #fef2f2 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.header {
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header-content {
+  max-width: 896px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.restaurant-info {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.restaurant-name {
+  font-size: 30px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.restaurant-description {
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.restaurant-details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.restaurant-detail {
+  display: flex;
+  align-items: center;
+}
+
+.restaurant-detail svg {
+  height: 16px;
+  width: 16px;
+  margin-right: 4px;
+}
+
+.search-container {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  height: 20px;
+  width: 20px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px 12px 40px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.search-input:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.category-filters {
+  display: flex;
+  overflow-x: auto;
+  gap: 8px;
+  padding-bottom: 8px;
+}
+
+.category-button {
+  padding: 8px 16px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  transition: all 0.2s;
+  font-size: 14px;
+}
+
+.category-button.all {
+  padding: 8px 16px;
+}
+
+.category-button.active {
+  background: #10b981;
+  color: white;
+}
+
+.category-button.inactive {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.category-button:hover {
+  transform: translateY(-1px);
+}
+
+.category-button svg {
+  margin-right: 8px;
+}
+
+.main-content {
+  flex-grow: 1;
+  max-width: 896px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 400px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 400px) {
+  .restaurant-details{
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+.menu-item {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  border: 1px solid #f3f4f6;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.item-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.item-description {
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.item-category {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.price-options-space {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.price-option-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.price-type {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.price-value {
+  font-weight: 600;
+  color: #14b8a6;
+}
+
+.price-type-single {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.price-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.price-single {
+  font-size: 18px;
+  font-weight: bold;
+  color: #14b8a6;
+}
+
+.no-items {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.no-items-text {
+  color: #6b7280;
+}
+
+.footer {
+  background: #1f2937;
+  color: white;
+  margin-top: auto;
+}
+
+.footer-content {
+  max-width: 896px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.footer-info {
+  text-align: center;
+}
+
+.footer-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.footer-message {
+  color: #d1d5db;
+  margin-bottom: 16px;
+}
+
+.footer-details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.footer-detail {
+  display: flex;
+  align-items: center;
+}
+
+.footer-detail svg {
+  height: 16px;
+  width: 16px;
+  margin-right: 8px;
+}
+
+.loading-container, .error-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-text {
+  color: #6b7280;
+}
+
+.error-content {
+  text-align: center;
+  padding: 24px;
+}
+
+.error-icon {
+  height: 48px;
+  width: 48px;
+  color: #ef4444;
+  margin: 0 auto 16px;
+}
+
+.error-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.retry-button {
+  background: #f97316;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.retry-button:hover {
+  background: #ea580c;
+}
